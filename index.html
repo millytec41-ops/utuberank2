@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>TubeSEO Tools</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <header class="site-header">
+      <div class="container header-inner">
+        <a class="brand" href="#home">TubeSEO</a>
+        <nav class="site-nav">
+          <a href="#tools">Tools</a>
+          <a href="#why">Why Us</a>
+          <a href="#cta">Start</a>
+          <a class="btn btn-secondary" href="#contact">Contact</a>
+        </nav>
+      </div>
+    </header>
+
+    <main>
+      <section class="hero-section" id="home">
+        <div class="container hero-grid">
+          <div class="hero-copy">
+            <p class="eyebrow">Free AI-Powered YouTube Tools</p>
+            <h1>Optimize Your YouTube SEO Like a Pro</h1>
+            <p>Boost your video rankings, increase views, and grow your channel with a suite of creator-first SEO tools.</p>
+            <div class="hero-actions">
+              <a class="btn btn-primary" href="#tools">Start Optimizing</a>
+              <a class="btn btn-outline" href="#why">Learn More</a>
+            </div>
+            <div class="hero-meta">
+              <span>Trusted by creators worldwide</span>
+              <span>Fast, free, and easy to use</span>
+            </div>
+          </div>
+          <div class="hero-card">
+            <div class="hero-card-inner">
+              <p class="hero-card-title">YouTube SEO Snapshot</p>
+              <div class="hero-card-item">
+                <strong>Keyword Score</strong>
+                <span>89 / 100</span>
+              </div>
+              <div class="hero-card-item">
+                <strong>Suggested Tags</strong>
+                <span>12</span>
+              </div>
+              <div class="hero-card-item">
+                <strong>Title Grade</strong>
+                <span>A+</span>
+              </div>
+              <button class="btn btn-primary" onclick="scrollToSection('tools')">Explore Tools</button>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="tools-section" id="tools">
+        <div class="container section-header">
+          <p class="eyebrow">Our YouTube SEO Tools</p>
+          <h2>Everything you need to optimize your content and grow your audience.</h2>
+        </div>
+        <div class="tool-grid" id="toolGrid"></div>
+      </section>
+
+      <section class="tool-panel" id="toolPanel" aria-hidden="true">
+        <div class="container panel-card">
+          <div class="panel-header">
+            <div>
+              <p class="eyebrow" id="panelLabel">Tool</p>
+              <h2 id="panelTitle">Tool</h2>
+              <p class="panel-description" id="panelDescription">Select a tool to start generating YouTube SEO content instantly.</p>
+            </div>
+            <button class="btn btn-outline panel-close" type="button" onclick="closeToolPanel()">Close</button>
+          </div>
+          <div class="panel-body">
+            <label class="panel-label" for="toolInput">Enter a topic, keyword, or video idea</label>
+            <textarea id="toolInput" rows="4" placeholder="e.g. beginner video editing tips"></textarea>
+            <button class="btn btn-primary" type="button" onclick="runTool()">Generate</button>
+            <div class="panel-result" id="panelResult">
+              <p class="result-title">Example Output</p>
+              <div class="result-content">Choose a tool and enter a prompt to activate it.</div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="feature-section" id="why">
+        <div class="container section-header">
+          <p class="eyebrow">Why Choose TubeSEO?</p>
+          <h2>Built by creators, for creators.</h2>
+        </div>
+        <div class="feature-grid">
+          <article class="feature-card">
+            <h3>AI-Powered</h3>
+            <p>Leverage modern AI to generate titles, tags, and descriptions tailored for YouTube search.</p>
+          </article>
+          <article class="feature-card">
+            <h3>Data-Driven</h3>
+            <p>Get recommendations based on trending keywords and competition insights that matter.</p>
+          </article>
+          <article class="feature-card">
+            <h3>Free & Reliable</h3>
+            <p>No hidden fees. All core tools are free to use so creators can focus on growth.</p>
+          </article>
+        </div>
+      </section>
+
+      <section class="cta-section" id="cta">
+        <div class="container cta-card">
+          <div>
+            <p class="eyebrow">Ready to Grow Your YouTube Channel?</p>
+            <h2>Start optimizing titles, tags, and descriptions with one click.</h2>
+          </div>
+          <div class="cta-actions">
+            <a class="btn btn-primary" href="#tools">Get Started Free</a>
+            <a class="btn btn-outline" href="#contact">Contact Us</a>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer" id="contact">
+      <div class="container footer-grid">
+        <div>
+          <a class="brand" href="#home">TubeSEO</a>
+          <p>Free AI-powered YouTube SEO tools to help creators grow their channels.</p>
+        </div>
+        <div class="footer-links">
+          <div>
+            <h4>Tools</h4>
+            <a href="#tools">Keyword Research</a>
+            <a href="#tools">Title Generator</a>
+            <a href="#tools">Description Generator</a>
+          </div>
+          <div>
+            <h4>Company</h4>
+            <a href="#why">About Us</a>
+            <a href="#contact">Contact</a>
+            <a href="#">Privacy</a>
+          </div>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span>© 2026 TubeSEO. All rights reserved.</span>
+        <span>Designed by MILLY-TEC</span>
+      </div>
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>
